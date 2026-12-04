@@ -1,0 +1,86 @@
+
+:root { --navy: midnightblue; --accent: teal; --sky: aliceblue; --gold: gold; --text: darkslategray; }
+
+body { background-color: var(--sky); color: var(--text); font-family: "Trebuchet MS", Verdana, sans-serif; line-height: 1.6; }
+h1, h2, h3, h4, .navbar-brand { font-family: Georgia, "Times New Roman", serif; }
+a { color: darkblue; }
+.note { color: dimgray; font-size: 0.95rem; }
+
+:focus-visible { outline: 3px solid crimson; outline-offset: 2px; }
+.site-nav :focus-visible, .site-footer :focus-visible, .hero :focus-visible { outline-color: var(--gold); }
+
+.skip-link { position: absolute; left: -999px; top: 0; background-color: var(--gold); color: black; padding: 0.5rem 1rem; z-index: 2000; }
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+.site-nav { background-color: var(--navy); }
+.site-nav .navbar-brand { color: white; font-weight: bold; }
+.site-nav .nav-link { color: white; border-bottom: 3px solid transparent; }
+.site-nav .nav-link:hover { color: var(--gold); }
+.site-nav .nav-link.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+.hero { background-color: var(--navy); color: white; padding: 3.5rem 0; }
+.hero h1 { font-size: calc(1.8rem + 1.5vw); max-width: 20ch; }
+.hero p { max-width: 60ch; }
+.btn-gold { background-color: var(--gold); border: 2px solid var(--gold); color: black; font-weight: bold; }
+.btn-gold:hover { background-color: goldenrod; border-color: goldenrod; color: black; }
+.btn-outline-light:hover { color: black; }
+
+.page-title { background-color: white; border-bottom: 4px solid var(--accent); padding: 2rem 0 1.5rem; }
+.section { padding: 2.5rem 0; }
+
+.ruler-row { display: grid; grid-template-columns: 6.5rem 1fr 5rem; gap: 0.75rem; align-items: center; margin-bottom: 0.75rem; }
+.ruler-bar { background-color: var(--accent); height: 1.25rem; border-radius: 0.25rem; }
+.ruler-value { text-align: right; font-weight: bold; }
+
+.dest-card, .info-card { background-color: white; border: 1px solid lightsteelblue; border-top: 5px solid var(--accent); border-radius: 0.5rem; padding: 1.25rem; height: 100%; }
+.cost-list { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; margin: 0.75rem 0; }
+.cost-list dt { font-weight: normal; }
+.cost-list dd { margin: 0; text-align: right; }
+.cost-total { border-top: 1px solid lightsteelblue; padding-top: 0.25rem; font-weight: bold; }
+
+.table caption { caption-side: top; color: var(--text); font-weight: bold; }
+.chart-box { position: relative; height: 320px; background-color: white; padding: 1rem; border: 1px solid lightsteelblue; border-radius: 0.5rem; }
+
+.gallery-img { width: 100%; height: 14rem; object-fit: cover; border-radius: 0.5rem; background-color: lavender; }
+.image-missing { background-color: lavender; border: 2px dashed slategray; border-radius: 0.5rem; padding: 2rem 1rem; text-align: center; margin: 0; min-height: 14rem; display: flex; align-items: center; justify-content: center; }
+
+.calc-result { background-color: white; border-left: 6px solid var(--gold); padding: 1rem; font-size: 1.15rem; }
+
+.site-footer { background-color: var(--navy); color: white; padding: 2rem 0; margin-top: 2rem; }
+.site-footer a { color: var(--gold); }
+
+input[type="text"],
+input[type="email"],
+textarea {
+  border: 3px solid navy !important;
+  box-shadow: 0 0 0 1px navy;
+  background-color: white;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: navy !important;
+  box-shadow: 0 0 0 3px navy;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  background-color: white !important;
+  border: 2px solid black !important;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-grid;
+  place-content: center;
+  vertical-align: middle;
+}
+
+input[type="checkbox"]:checked {
+  background-color: navy !important;
+  border-color: navy !important;
+}
+

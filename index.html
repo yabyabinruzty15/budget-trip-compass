@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Budget Trip Compass</title>
+  <meta name="description" content="Compare the daily cost of food, transport and lodging in four cities.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Budget Trip Compass</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="main-menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="compare.html">Compare</a></li>
+            <li class="nav-item"><a class="nav-link" href="trips.html">Trips</a></li>
+            <li class="nav-item"><a class="nav-link" href="tips.html">Tips</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <h1>See what a trip really costs before you book it</h1>
+        <p class="lead">Compare daily costs for food, transport and lodging in five cities, then try budget, mid-range and luxury trips side by side.</p>
+        <a class="btn btn-gold me-2 mb-2" href="compare.html">Compare destinations</a>
+        <a class="btn btn-outline-light mb-2" href="destinations.html">Browse destinations</a>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2>Mid-range cost per day at a glance</h2>
+        <noscript><p class="alert alert-warning">This page needs JavaScript to show the prices.</p></noscript>
+        <p id="home-range" class="note"></p>
+        <div id="cost-ruler" role="group" aria-label="Mid-range cost per person per day, cheapest first"></div>
+      </div>
+    </section>
+    <section class="section pt-0">
+      <div class="container">
+        <h2>Three ways to travel</h2>
+        <div class="row g-3" id="level-cards"></div>
+      </div>
+    </section>
+    <section class="section pt-0">
+      <div class="container">
+        <h2>Explore the guide</h2>
+        <ul>
+          <li><a href="destinations.html">Destinations</a>: search and sort the cost of each city.</li>
+          <li><a href="compare.html">Compare</a>: pick up to three cities and see a table and a bar chart.</li>
+          <li><a href="trips.html">Trips</a>: 7-day examples and a trip cost calculator.</li>
+          <li><a href="tips.html">Tips</a>: best time to visit and ways to save money.</li>
+          <li><a href="gallery.html">Gallery</a>: photos of each destination.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p class="mb-1"><strong>Budget Trip Compass</strong> &mdash; a student project by <span data-site-author>the site author</span>, &copy; <span data-site-year>2026</span>.</p>
+      <p class="mb-1">Prices are estimates in Philippine pesos (&#8369;) per person per day, flights not included. <a href="about.html">See where the numbers come from</a>.</p>
+      <p class="mb-0"><a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
